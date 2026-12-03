@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoBR | Corretora Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="logo">Crypto<span>BR</span></div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#mercado">Mercado</a>
+            <a href="#carteira">Minha carteira</a>
+            <a href="#transacoes">Transações</a>
+        </nav>
+
+        <a href="#cadastro" class="botao-topo">Cadastrar</a>
+    </header>
+
+    <main>
+
+        <section class="apresentacao" id="inicio">
+            <div>
+                <span class="etiqueta">SUA CORRETORA DIGITAL</span>
+                <h1>O futuro financeiro começa <span>aqui.</span></h1>
+                <p>Compre, venda e acompanhe criptomoedas em uma plataforma simples e moderna.</p>
+                <a href="#mercado" class="botao-principal">Explorar mercado</a>
+            </div>
+
+            <div class="grafico">
+                <div class="grafico-texto">
+                    <span>Mercado digital</span>
+                    <h2>CryptoBR</h2>
+                    <div class="grafico-linha">↗</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resumo">
+            <div class="card-resumo">
+                <span>Saldo disponível</span>
+                <h2 id="saldo">R$ 10.000,00</h2>
+                <p>Conta demonstrativa</p>
+            </div>
+
+            <div class="card-resumo">
+                <span>Criptomoedas disponíveis</span>
+                <h2>03</h2>
+                <p>Ativos cadastrados</p>
+            </div>
+
+            <div class="card-resumo">
+                <span>Minha carteira</span>
+                <h2 id="total-ativos">03</h2>
+                <p>Ativos em carteira</p>
+            </div>
+        </section>
+
+        <section class="secao" id="mercado">
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">INVESTIMENTOS</span>
+                    <h2>Mercado de criptomoedas</h2>
+                </div>
+                <span class="status">● Mercado demonstrativo</span>
+            </div>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Criptomoeda</th>
+                            <th>Símbolo</th>
+                            <th>Preço atual</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-criptomoedas">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="secao" id="carteira">
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">SEUS ATIVOS</span>
+                    <h2>Minha carteira</h2>
+                </div>
+            </div>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Criptomoeda</th>
+                            <th>Quantidade</th>
+                            <th>Preço atual</th>
+                            <th>Valor estimado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-carteira">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="secao" id="operacoes">
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">NEGOCIAÇÃO</span>
+                    <h2>Comprar ou vender</h2>
+                </div>
+            </div>
+
+            <form id="form-operacao" class="formulario">
+                <div class="campo">
+                    <label>Criptomoeda</label>
+                    <select id="criptomoeda" required>
+                        <option value="">Selecione uma moeda</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Tipo de operação</label>
+                    <select id="tipo" required>
+                        <option value="compra">Comprar</option>
+                        <option value="venda">Vender</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Quantidade</label>
+                    <input type="number" id="quantidade"
+                    min="0.0000000001" step="0.0000000001"
+                    placeholder="Ex: 0.01" required>
+                </div>
+
+                <div class="campo">
+                    <label>Preço unitário</label>
+                    <input type="text" id="preco" readonly>
+                </div>
+
+                <div class="campo">
+                    <label>Valor total</label>
+                    <input type="text" id="valor-total" readonly>
+                </div>
+
+                <button type="submit" class="botao-principal">
+                    Confirmar operação demonstrativa
+                </button>
+            </form>
+        </section>
+
+        <section class="secao" id="transacoes">
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">MOVIMENTAÇÕES</span>
+                    <h2>Histórico de transações</h2>
+                </div>
+            </div>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Criptomoeda</th>
+                            <th>Operação</th>
+                            <th>Quantidade</th>
+                            <th>Valor total</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-transacoes">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="secao" id="cadastro">
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">NOVO CLIENTE</span>
+                    <h2>Crie sua conta</h2>
+                </div>
+            </div>
+
+            <form id="form-cadastro" class="formulario">
+                <div class="campo">
+                    <label>Nome completo</label>
+                    <input type="text" name="nome" required>
+                </div>
+
+                <div class="campo">
+                    <label>E-mail</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="campo">
+                    <label>Telefone</label>
+                    <input type="tel" name="telefone" required>
+                </div>
+
+                <div class="campo">
+                    <label>CPF</label>
+                    <input type="text" name="cpf" maxlength="14" required>
+                </div>
+
+                <div class="campo">
+                    <label>CEP</label>
+                    <input type="text" name="cep" maxlength="9" required>
+                </div>
+
+                <div class="campo">
+                    <label>Estado</label>
+                    <input type="text" name="estado" maxlength="2" required>
+                </div>
+
+                <div class="campo">
+                    <label>Cidade</label>
+                    <input type="text" name="cidade" required>
+                </div>
+
+                <div class="campo">
+                    <label>Rua</label>
+                    <input type="text" name="rua" required>
+                </div>
+
+                <div class="campo">
+                    <label>Bairro</label>
+                    <input type="text" name="bairro" required>
+                </div>
+
+                <div class="campo">
+                    <label>Número</label>
+                    <input type="text" name="numero" required>
+                </div>
+
+                <button type="submit" class="botao-principal">
+                    Cadastrar usuário
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">Crypto<span>BR</span></div>
+        <p>Plataforma acadêmica demonstrativa de corretora digital.</p>
+        <p>© 2026 CryptoBR. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
